@@ -10,7 +10,7 @@ paginate: 3
 
 title: "Nerdy blog"
 author: "Tom Artiom Fiodorov"
-email: "a.fiodorov@yahoo.co.uk"
+email: "blog@fiodorov.es"
 url: "https://afiodorov.github.io"
 baseurl:
 highlighter: "rouge"
@@ -22,4 +22,4 @@ sass:
   sass_dir: public/css
   style: :compressed
 
-gems: [jekyll-paginate]
+plugins: [jekyll-paginate]
