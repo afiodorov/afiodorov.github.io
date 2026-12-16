@@ -3,7 +3,7 @@ layout: page
 title: About
 ---
 
-I am merely a blogging entity refusing to self-identify with anything. Contact me at a.fiodorov⊕yahoo.co.uk.
+I am merely a blogging entity refusing to self-identify with anything. Contact me at blog⊕fiodorov.es.
 
 GPG fingerprint: `D768 806B 7C1E D48F 00C6  7704 40B9 8013 5B8B 0F81`
 
